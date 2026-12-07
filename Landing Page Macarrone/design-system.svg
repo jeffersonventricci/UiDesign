@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2200" viewBox="0 0 1600 2200" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Design System — Dom Macarrone</title>
+  <desc id="description">Prancha vetorial editável com a identidade visual, tokens, tipografia, componentes e regras responsivas do site Dom Macarrone.</desc>
+  <defs>
+    <linearGradient id="wineGradient" x1="80" y1="120" x2="1510" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B0019"/>
+      <stop offset="0.58" stop-color="#680022"/>
+      <stop offset="1" stop-color="#8C123A"/>
+    </linearGradient>
+    <linearGradient id="goldGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8D45D"/>
+      <stop offset="1" stop-color="#F1B51C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#461F13" flood-opacity="0.12"/>
+    </filter>
+    <style>
+      .sans { font-family: 'DM Sans', 'Segoe UI', sans-serif; }
+      .serif { font-family: 'Playfair Display', Georgia, serif; }
+      .wine { fill: #680022; }
+      .ink { fill: #2D211E; }
+      .muted { fill: #67564D; }
+      .cream { fill: #FFF3DF; }
+      .smallcaps { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2.5px; }
+      .label { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 1px; }
+      .body { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 16px; }
+      .token { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 14px; font-weight: 600; }
+      .hex { font-family: 'DM Sans', 'Segoe UI', sans-serif; font-size: 13px; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+
+  <!-- Background and page frame -->
+  <rect width="1600" height="2200" fill="#FFF3DF"/>
+  <rect x="24" y="24" width="1552" height="2152" rx="24" stroke="#EAD8BE" stroke-width="2"/>
+
+  <!-- Cover -->
+  <g id="brand-cover">
+    <rect x="48" y="48" width="1504" height="350" rx="22" fill="url(#wineGradient)"/>
+    <circle cx="1440" cy="106" r="176" fill="#F1B51C" fill-opacity="0.08"/>
+    <circle cx="1388" cy="322" r="88" fill="#F8D45D" fill-opacity="0.09"/>
+    <path d="M76 101H125" stroke="#F1B51C" stroke-width="4"/>
+    <text x="76" y="146" class="smallcaps" fill="#F8D45D">SISTEMA VISUAL · EDIÇÃO 01</text>
+    <text x="76" y="235" class="serif" font-size="76" font-weight="500" letter-spacing="-3" fill="#FFF3DF">DOM MACARRONE</text>
+    <text x="80" y="284" class="serif" font-size="25" font-style="italic" fill="#F7E6CE">La pasta è un’arte.</text>
+    <text x="80" y="344" class="sans" font-size="16" fill="#FFF3DF" fill-opacity="0.8">Design system baseado na experiência final do restaurante.</text>
+    <rect x="1220" y="285" width="258" height="60" rx="30" fill="#F1B51C"/>
+    <text x="1349" y="322" class="sans" font-size="15" font-weight="700" fill="#4B0019" text-anchor="middle">ITALIANO · ARTESANAL · ACOLHEDOR</text>
+  </g>
+
+  <!-- Palette -->
+  <g id="color-palette">
+    <text x="76" y="458" class="smallcaps" fill="#8C123A">01 / PALETA DA MARCA</text>
+    <text x="76" y="500" class="serif wine" font-size="34">Cores que abrem o apetite.</text>
+    <text x="76" y="530" class="body muted">Creme acolhedor, vinho profundo e dourado para acentos.</text>
+
+    <g transform="translate(76 560)">
+      <rect width="280" height="150" rx="14" fill="#FFF3DF" stroke="#E4D2B8" stroke-width="2"/>
+      <text x="20" y="112" class="label wine">CREME</text><text x="20" y="135" class="hex muted">--color-cream · #FFF3DF</text>
+    </g>
+    <g transform="translate(376 560)">
+      <rect width="280" height="150" rx="14" fill="#FFF8ED" stroke="#E4D2B8" stroke-width="2"/>
+      <text x="20" y="112" class="label wine">CREME SUAVE</text><text x="20" y="135" class="hex muted">--color-cream-soft · #FFF8ED</text>
+    </g>
+    <g transform="translate(676 560)">
+      <rect width="280" height="150" rx="14" fill="#F7E6CE"/>
+      <text x="20" y="112" class="label wine">CREME PROFUNDO</text><text x="20" y="135" class="hex muted">--color-cream-deep · #F7E6CE</text>
+    </g>
+    <g transform="translate(976 560)">
+      <rect width="280" height="150" rx="14" fill="#680022"/>
+      <text x="20" y="112" class="label cream">VINHO</text><text x="20" y="135" class="hex cream">--color-wine · #680022</text>
+    </g>
+    <g transform="translate(1276 560)">
+      <rect width="248" height="150" rx="14" fill="#4B0019"/>
+      <text x="20" y="112" class="label cream">VINHO ESCURO</text><text x="20" y="135" class="hex cream">#4B0019</text>
+    </g>
+
+    <g transform="translate(76 730)">
+      <rect width="280" height="104" rx="14" fill="#8C123A"/>
+      <text x="20" y="68" class="label cream">VINHO CLARO</text><text x="20" y="90" class="hex cream">--color-wine-light · #8C123A</text>
+    </g>
+    <g transform="translate(376 730)">
+      <rect width="280" height="104" rx="14" fill="#F1B51C"/>
+      <text x="20" y="68" class="label" fill="#4B0019">DOURADO</text><text x="20" y="90" class="hex" fill="#4B0019">--color-gold · #F1B51C</text>
+    </g>
+    <g transform="translate(676 730)">
+      <rect width="280" height="104" rx="14" fill="#F8D45D"/>
+      <text x="20" y="68" class="label" fill="#4B0019">DOURADO SUAVE</text><text x="20" y="90" class="hex" fill="#4B0019">--color-gold-soft · #F8D45D</text>
+    </g>
+    <g transform="translate(976 730)">
+      <rect width="280" height="104" rx="14" fill="#2D211E"/>
+      <text x="20" y="68" class="label cream">TINTA</text><text x="20" y="90" class="hex cream">--color-ink · #2D211E</text>
+    </g>
+    <g transform="translate(1276 730)">
+      <rect width="248" height="104" rx="14" fill="#67564D"/>
+      <text x="20" y="68" class="label cream">SECUNDÁRIA</text><text x="20" y="90" class="hex cream">#67564D</text>
+    </g>
+  </g>
+
+  <!-- Typography -->
+  <g id="typography">
+    <rect x="48" y="872" width="720" height="390" rx="20" fill="#FFF8ED"/>
+    <text x="80" y="920" class="smallcaps" fill="#8C123A">02 / TIPOGRAFIA</text>
+    <text x="80" y="955" class="label wine">DISPLAY · PLAYFAIR DISPLAY</text>
+    <text x="80" y="1030" class="serif wine" font-size="58" font-weight="500" letter-spacing="-2">A arte da massa.</text>
+    <text x="80" y="1074" class="serif wine" font-size="30" font-style="italic">La pasta è un’arte.</text>
+    <path d="M80 1100H730" stroke="#EAD8BE" stroke-width="2"/>
+    <text x="80" y="1140" class="label wine">INTERFACE · DM SANS</text>
+    <text x="80" y="1180" class="sans ink" font-size="20" font-weight="600">Tradição, cuidado artesanal e sabores.</text>
+    <text x="80" y="1215" class="sans muted" font-size="16">Texto corrido · 16 px · line-height 1.6</text>
+
+    <rect x="792" y="872" width="760" height="390" rx="20" fill="#FFF8ED"/>
+    <text x="824" y="920" class="smallcaps" fill="#8C123A">ESCALA EDITORIAL FLUIDA</text>
+    <text x="824" y="980" class="serif wine" font-size="42" font-weight="500">Título de seção</text>
+    <text x="824" y="1015" class="token muted">H2 · clamp(2.2rem, 4vw, 3.4rem)</text>
+    <text x="824" y="1070" class="serif wine" font-size="28" font-weight="600">Nome do prato</text>
+    <text x="824" y="1100" class="token muted">H3 · Playfair Display · peso 600</text>
+    <text x="824" y="1150" class="sans ink" font-size="16">Texto principal para leitura confortável.</text>
+    <text x="824" y="1180" class="token muted">Body · DM Sans · 0.97rem · line-height 1.6</text>
+    <text x="824" y="1225" class="smallcaps wine">EYEBROW · 0.67rem · TRACKING 0.18EM</text>
+  </g>
+
+  <!-- Components -->
+  <g id="components">
+    <text x="76" y="1325" class="smallcaps" fill="#8C123A">03 / COMPONENTES</text>
+    <text x="76" y="1367" class="serif wine" font-size="34">Uma experiência coesa, do CTA ao card.</text>
+
+    <rect x="76" y="1395" width="710" height="286" rx="20" fill="#FFF8ED"/>
+    <text x="108" y="1440" class="label wine">BOTÕES · CÁPSULA + REVELAÇÃO RADIAL</text>
+    <rect x="108" y="1470" width="250" height="58" rx="29" fill="#680022" stroke="#680022" stroke-width="2"/>
+    <text x="233" y="1506" class="sans" font-size="15" font-weight="700" fill="#FFF3DF" text-anchor="middle">Conheça o cardápio  ›</text>
+    <text x="388" y="1493" class="smallcaps wine">NORMAL</text><text x="388" y="1518" class="body muted">Vinho sólido · texto creme</text>
+    <rect x="108" y="1550" width="250" height="58" rx="29" fill="#FFF3DF" stroke="#680022" stroke-width="2"/>
+    <rect x="108" y="1550" width="84" height="58" rx="29" fill="#680022"/>
+    <text x="233" y="1586" class="sans" font-size="15" font-weight="700" fill="#680022" text-anchor="middle">Reserve sua mesa  ›</text>
+    <text x="388" y="1573" class="smallcaps wine">HOVER / FOCO</text><text x="388" y="1598" class="body muted">Creme revelado · contorno vinho</text>
+    <text x="108" y="1645" class="token muted">Raio 999px · altura compacta 2.45rem · foco visível dourado</text>
+
+    <rect x="814" y="1395" width="710" height="286" rx="20" fill="#FFF8ED"/>
+    <text x="846" y="1440" class="label wine">FILTROS E NAVEGAÇÃO</text>
+    <rect x="846" y="1470" width="168" height="42" rx="21" fill="#680022" stroke="#680022"/>
+    <text x="930" y="1497" class="sans" font-size="13" font-weight="700" fill="#FFF3DF" text-anchor="middle">Massas recheadas</text>
+    <rect x="1028" y="1470" width="188" height="42" rx="21" fill="#FFF8ED" stroke="#680022" stroke-opacity="0.5"/>
+    <text x="1122" y="1497" class="sans wine" font-size="13" font-weight="600" text-anchor="middle">Massas tradicionais</text>
+    <text x="846" y="1550" class="sans wine" font-size="16" font-weight="600">Início</text>
+    <path d="M846 1560H896" stroke="#F1B51C" stroke-width="3"/>
+    <text x="932" y="1550" class="sans ink" font-size="16">Nossa história</text>
+    <text x="846" y="1610" class="body muted">Link ativo: dourado com sublinhado.</text>
+    <text x="846" y="1640" class="body muted">Filtro selecionado: vinho sólido com texto creme.</text>
+
+    <!-- Dish card specimen -->
+    <rect x="76" y="1706" width="930" height="330" rx="20" fill="#FFF8ED"/>
+    <text x="108" y="1750" class="label wine">CARD DE PRATO</text>
+    <g filter="url(#softShadow)">
+      <rect x="108" y="1775" width="560" height="190" rx="12" fill="#FFF7E9" stroke="#EAD8BE"/>
+      <rect x="108" y="1775" width="220" height="190" rx="12" fill="#F7E6CE"/>
+      <circle cx="218" cy="1870" r="56" fill="#E6B45B"/>
+      <circle cx="218" cy="1870" r="36" fill="#F1B51C"/>
+      <path d="M187 1866c14-24 43-22 60 0M190 1880c20 18 39 18 57 0" stroke="#8C123A" stroke-width="5" stroke-linecap="round"/>
+      <text x="352" y="1827" class="serif wine" font-size="26" font-weight="600">Ravioli di Ricotta</text>
+      <text x="352" y="1861" class="sans ink" font-size="14">Massa artesanal recheada</text>
+      <text x="352" y="1883" class="sans ink" font-size="14">com ricota e ervas.</text>
+      <text x="352" y="1932" class="serif wine" font-size="22" font-weight="700">R$ 00,00</text>
+    </g>
+    <text x="704" y="1810" class="smallcaps wine">ESTRUTURA</text>
+    <text x="704" y="1850" class="body ink">Imagem + conteúdo</text>
+    <text x="704" y="1880" class="body ink">Fundo creme suave</text>
+    <text x="704" y="1910" class="body ink">Borda sutil · raio 0.6rem</text>
+    <text x="704" y="1940" class="body ink">Elevação leve no hover</text>
+    <text x="704" y="1990" class="token muted">Nome em serifada · preço em vinho</text>
+
+    <!-- Layout and accessibility -->
+    <rect x="1032" y="1706" width="492" height="330" rx="20" fill="#680022"/>
+    <text x="1064" y="1750" class="label" fill="#F8D45D">04 / LAYOUT &amp; ACESSIBILIDADE</text>
+    <text x="1064" y="1800" class="sans cream" font-size="17" font-weight="600">Conteúdo máximo</text>
+    <text x="1064" y="1828" class="sans cream" font-size="15" fill-opacity="0.8">82rem · margens fluidas</text>
+    <path d="M1064 1850H1492" stroke="#FFF3DF" stroke-opacity="0.24"/>
+    <text x="1064" y="1890" class="sans cream" font-size="17" font-weight="600">Breakpoints</text>
+    <text x="1064" y="1918" class="sans cream" font-size="15" fill-opacity="0.8">64rem · telas médias</text>
+    <text x="1064" y="1943" class="sans cream" font-size="15" fill-opacity="0.8">46rem · celulares</text>
+    <path d="M1064 1965H1492" stroke="#FFF3DF" stroke-opacity="0.24"/>
+    <text x="1064" y="2000" class="sans cream" font-size="15">Foco dourado · alt nas imagens · movimento reduzido</text>
+  </g>
+
+  <!-- Footer note -->
+  <g id="handoff-note">
+    <path d="M76 2080H1524" stroke="#D9C5A9" stroke-width="2"/>
+    <text x="76" y="2120" class="smallcaps wine">HANDOFF</text>
+    <text x="210" y="2120" class="sans ink" font-size="15">Tokens CSS em css/design-tokens.css · Componentes e layout em css/style.css</text>
+    <text x="1524" y="2120" class="sans muted" font-size="14" text-anchor="end">DOM MACARRONE · DESIGN SYSTEM</text>
+    <text x="76" y="2150" class="sans muted" font-size="13">No Figma: importe o SVG e desagrupe para ajustar textos e vetores. Fontes podem depender das fontes instaladas no sistema.</text>
+  </g>
+</svg>
