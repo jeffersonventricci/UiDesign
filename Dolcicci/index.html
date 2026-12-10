@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolcicci · Doceria artesanal</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a class="logo" href="#">Dolcicci</a>
+    <nav>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#festas">Festas</a>
+      <a href="#entrega">Entrega</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="eyebrow" id="hero-eyebrow" data-reveal></p>
+        <h1 data-reveal><span id="hero-titulo"></span> <em id="hero-destaque"></em></h1>
+        <p class="lead" id="hero-texto" data-reveal></p>
+        <div class="botoes" data-reveal>
+          <a class="btn btn-primario" href="#cardapio" id="hero-btn1"></a>
+          <a class="btn btn-secundario" href="#festas" id="hero-btn2"></a>
+        </div>
+        <ul class="selos" id="hero-selos" data-reveal></ul>
+      </div>
+      <figure class="hero-img" data-reveal>
+        <img id="hero-img" alt="Destaque da semana">
+      </figure>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+      <div class="cabeca">
+        <h2 data-split data-reveal>Um cardápio curto, feito por encomenda</h2>
+        <p data-reveal>Poucos itens, sempre frescos. Escolha o seu e finalize em poucos toques.</p>
+      </div>
+      <div class="filtros" id="filtros"></div>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="festas" id="festas">
+      <div class="festas-caixa" data-reveal>
+        <div>
+          <p class="eyebrow">Festas e eventos</p>
+          <h2 id="festas-titulo" data-split data-reveal></h2>
+          <p id="festas-texto" data-reveal></p>
+          <a class="btn btn-primario" href="#cardapio">Montar a encomenda →</a>
+        </div>
+        <div class="blocos" id="festas-blocos"></div>
+      </div>
+    </section>
+
+    <section class="entrega" id="entrega">
+      <div class="colunas" id="entrega-colunas"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>
+      <p class="logo">Dolcicci</p>
+      <p id="rodape-slogan"></p>
+    </div>
+    <div>
+      <p class="eyebrow">Atendimento</p>
+      <p id="rodape-horario"></p>
+      <p id="rodape-endereco"></p>
+    </div>
+    <p class="copy">© 2026 Dolcicci. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>

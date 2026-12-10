@@ -1,0 +1,239 @@
+/* Paleta e tipografia do design system Dolcicci */
+:root {
+  --vinho: #76070D;
+  --vermelho: #A90E18;
+  --dourado: #F5C34B;
+  --creme-dourado: #FFE6A0;
+  --chocolate: #2B100B;
+  --creme: #F7EBD5;
+  --campo: #FFF9EF;
+  --apoio: #6F5F58;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--creme);
+  color: var(--chocolate);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; object-fit: cover; }
+
+/* Topo */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 6vw;
+  position: sticky;
+  top: 0;
+  background: var(--creme);
+  z-index: 10;
+}
+.topo nav {
+  display: flex;
+  gap: 28px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--apoio);
+}
+.logo { font-size: 24px; letter-spacing: 0.08em; }
+
+/* Seções */
+section { padding: 80px 6vw; }
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--vermelho);
+  margin-bottom: 16px;
+}
+
+h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1.05; margin-bottom: 24px; }
+h1 em { display: block; color: var(--vinho); font-style: italic; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.1; }
+
+/* Botões */
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+.btn-primario { background: var(--vermelho); color: #fff; }
+.btn-secundario { border-color: var(--chocolate); }
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  min-height: 85vh;
+}
+.lead { color: var(--apoio); font-size: 1.1rem; max-width: 44ch; margin-bottom: 32px; }
+.botoes { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; }
+.selos {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--apoio);
+}
+.selos li::before { content: "•"; color: var(--vermelho); margin-right: 8px; }
+.hero-img img { width: 100%; height: 70vh; border-radius: 24px; }
+
+/* Cardápio */
+.cabeca {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 32px;
+}
+.cabeca p { color: var(--apoio); }
+.filtros { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 32px; }
+.filtro {
+  border: none;
+  background: #efe2c8;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--chocolate);
+  cursor: pointer;
+}
+.filtro.ativo { background: var(--vermelho); color: #fff; }
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 28px;
+}
+.card {
+  background: var(--campo);
+  border-radius: 20px;
+  padding: 14px 14px 22px;
+  box-shadow: 0 4px 12px rgba(43, 16, 11, 0.08);
+}
+.card-img {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+.card-img img { width: 100%; height: 100%; }
+.selo-card {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #fff;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--vinho);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.card h3 { font-size: 1.3rem; margin: 0 8px 8px; }
+.card p { color: var(--apoio); font-size: 0.95rem; margin: 0 8px 16px; }
+.card-rodape { display: flex; justify-content: space-between; align-items: center; margin: 0 8px; }
+.preco { font-weight: 700; color: var(--vinho); font-size: 1.1rem; }
+.btn-add {
+  background: var(--creme-dourado);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Festas */
+.festas { background: #F5E9CF; }
+.festas-caixa {
+  background: var(--campo);
+  border-radius: 24px;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+.festas-caixa > div:first-child p { color: var(--apoio); margin: 16px 0 28px; }
+.blocos { display: grid; gap: 28px; align-content: center; }
+.bloco h3 { font-size: 1.4rem; color: var(--vinho); }
+.bloco p { color: var(--apoio); font-size: 0.95rem; margin-top: 6px; }
+
+/* Entrega */
+.colunas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.coluna h3 { font-size: 1.6rem; margin-bottom: 10px; }
+.coluna p { color: var(--apoio); }
+
+/* Rodapé */
+.rodape {
+  background: #F2E4C6;
+  padding: 50px 6vw;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  color: var(--apoio);
+  font-size: 14px;
+}
+.rodape .copy {
+  grid-column: 1 / -1;
+  border-top: 1px solid #e0cfa8;
+  padding-top: 20px;
+  font-size: 12px;
+}
+
+/* Animação de entrada (mesmo padrão do fade-in-reveal.html) */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s var(--ease), transform 0.8s var(--ease);
+  transition-delay: var(--delay, 0s);
+}
+.js [data-reveal].is-visible { opacity: 1; transform: none; }
+
+.js .word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.6em);
+  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition-delay: var(--delay, 0s);
+}
+.js .is-visible .word { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal], .js .word { opacity: 1; transform: none; transition: none; }
+}
+
+/* Telas menores */
+@media (max-width: 800px) {
+  .hero, .cabeca, .festas-caixa, .colunas, .rodape { grid-template-columns: 1fr; }
+  .topo nav { display: none; }
+  .hero-img img { height: 50vh; }
+  .festas-caixa { padding: 30px; }
+}
