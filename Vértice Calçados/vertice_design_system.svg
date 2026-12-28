@@ -1,0 +1,405 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1900" viewBox="0 0 1600 1900">
+  <defs>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="65%" stop-color="#0F1115"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="85%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0F1115" fill-opacity="0.08"/>
+    </pattern>
+    <filter id="neonBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#3B82F6" flood-opacity="0.55"/>
+    </filter>
+    <filter id="neonIg" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#E1306C" flood-opacity="0.6"/>
+    </filter>
+    <filter id="neonWa" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#25D366" flood-opacity="0.6"/>
+    </filter>
+    <filter id="neonFb" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#1877F2" flood-opacity="0.6"/>
+    </filter>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F1115" flood-opacity="0.07"/>
+    </filter>
+    <style>
+      .display { font-family: 'Space Grotesk', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; }
+      .sans { font-family: 'Inter', 'Liberation Sans', 'DejaVu Sans', Arial, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', 'Courier New', monospace; }
+      .section-kicker { font-size: 12px; font-weight: 700; letter-spacing: 2.2px; fill: #2563EB; text-transform: uppercase; }
+      .section-title { font-size: 28px; font-weight: 700; fill: #0F1115; }
+      .card-label { font-size: 12px; font-weight: 700; fill: #0F1115; }
+      .card-sub { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect width="1600" height="1900" fill="#F8FAFC"/>
+
+  <!-- ================= HEADER BANNER ================= -->
+  <rect x="0" y="0" width="1600" height="210" fill="url(#headerGrad)"/>
+  <rect x="0" y="0" width="1600" height="210" fill="url(#blueGlow)"/>
+  <rect x="0" y="206" width="1600" height="4" fill="#2563EB"/>
+
+  <!-- Geometric Logo Mark in Header -->
+  <g transform="translate(64, 62)">
+    <rect width="78" height="78" rx="22" fill="#FFFFFF"/>
+    <g transform="translate(15, 15) scale(2.0)">
+      <path d="M3 5L10.6 19H13.4L21 5H17.4L12 15.1L6.6 5H3Z" fill="#0F1115"/>
+      <path d="M12 15.1L17.4 5H21L13.4 19H12V15.1Z" fill="#1D4ED8"/>
+    </g>
+    <text x="104" y="34" class="display" font-size="34" font-weight="700" letter-spacing="4" fill="#FFFFFF">VÉRTICE</text>
+    <text x="106" y="54" class="sans" font-size="13" font-weight="700" letter-spacing="4.2" fill="#60A5FA">CALÇADOS · DESIGN SYSTEM</text>
+    <text x="106" y="75" class="sans" font-size="14" fill="#CBD5E1">Identidade visual, paleta de cores, tipografia, componentes, faixas editoriais e animações — Versão v6</text>
+  </g>
+
+  <!-- Right pills in Header -->
+  <g transform="translate(1190, 82)">
+    <rect width="110" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="55" y="20" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">36 Produtos</text>
+    <rect x="122" y="0" width="116" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="180" y="20" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">5 Páginas</text>
+    <rect x="250" y="0" width="96" height="32" rx="16" fill="#2563EB"/>
+    <text x="298" y="20" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">v6.0</text>
+  </g>
+
+  <!-- ================= 01. BRAND & LOGO ================= -->
+  <g transform="translate(64, 250)">
+    <text class="section-kicker" y="14">01 · Identidade &amp; Logotipo</text>
+    <text class="section-title display" y="46">Marca VÉRTICE Calçados</text>
+
+    <!-- Light lockup -->
+    <rect y="68" width="465" height="132" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+    <g transform="translate(36, 102)">
+      <rect width="60" height="60" rx="16" fill="#0F1115"/>
+      <g transform="translate(12, 12) scale(1.5)">
+        <path d="M3 5L10.6 19H13.4L21 5H17.4L12 15.1L6.6 5H3Z" fill="#FFFFFF"/>
+        <path d="M12 15.1L17.4 5H21L13.4 19H12V15.1Z" fill="#3B82F6"/>
+      </g>
+      <text x="78" y="28" class="display" font-size="24" font-weight="700" letter-spacing="3.5" fill="#0F1115">VÉRTICE</text>
+      <text x="79" y="45" class="sans" font-size="11" font-weight="700" letter-spacing="3.2" fill="#2563EB">CALÇADOS</text>
+    </g>
+    <text x="36" y="185" class="card-sub sans">Versão Principal · Fundo Claro (#FFFFFF)</text>
+
+    <!-- Dark lockup -->
+    <rect x="495" y="68" width="465" height="132" rx="20" fill="#0F1115" stroke="#1E293B" filter="url(#softShadow)"/>
+    <g transform="translate(531, 102)">
+      <rect width="60" height="60" rx="16" fill="#FFFFFF"/>
+      <g transform="translate(12, 12) scale(1.5)">
+        <path d="M3 5L10.6 19H13.4L21 5H17.4L12 15.1L6.6 5H3Z" fill="#0F1115"/>
+        <path d="M12 15.1L17.4 5H21L13.4 19H12V15.1Z" fill="#1D4ED8"/>
+      </g>
+      <text x="78" y="28" class="display" font-size="24" font-weight="700" letter-spacing="3.5" fill="#FFFFFF">VÉRTICE</text>
+      <text x="79" y="45" class="sans" font-size="11" font-weight="700" letter-spacing="3.2" fill="#60A5FA">CALÇADOS</text>
+    </g>
+    <text x="531" y="185" class="sans" font-size="11" fill="#94A3B8">Versão Invertida · Footer / Hero (#0F1115)</text>
+
+    <!-- Icon Mark Spec -->
+    <rect x="990" y="68" width="482" height="132" rx="20" fill="#EEF0F4" stroke="#CBD5E1"/>
+    <g transform="translate(1024, 96)">
+      <rect width="74" height="74" rx="20" fill="#0F1115"/>
+      <g transform="translate(15, 15) scale(1.83)">
+        <path d="M3 5L10.6 19H13.4L21 5H17.4L12 15.1L6.6 5H3Z" fill="#FFFFFF"/>
+        <path d="M12 15.1L17.4 5H21L13.4 19H12V15.1Z" fill="#3B82F6"/>
+      </g>
+      <text x="98" y="24" class="card-label sans">Símbolo Geométrico “V”</text>
+      <text x="98" y="44" class="card-sub sans">Grid 24×24px · Asa direita em #3B82F6</text>
+      <text x="98" y="62" class="mono" font-size="11" fill="#475569">border-radius: 16px (Header 44×44)</text>
+    </g>
+  </g>
+
+  <!-- ================= 02. COLOR PALETTE ================= -->
+  <g transform="translate(64, 495)">
+    <text class="section-kicker" y="14">02 · Paleta de Cores</text>
+    <text class="section-title display" y="46">Cores da Marca, Neutros &amp; Semântica</text>
+
+    <!-- Row 1: Core Brand & Surfaces (6 swatches) -->
+    <g transform="translate(0, 68)">
+      <!-- Brand Ink -->
+      <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <rect x="8" y="8" width="216" height="70" rx="11" fill="#0F1115"/>
+      <text x="14" y="98" class="card-label sans">Brand Ink</text>
+      <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#0F1115 · Header / CTA</text>
+
+      <!-- Brand Accent -->
+      <g transform="translate(248, 0)">
+        <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="#1D4ED8"/>
+        <text x="14" y="98" class="card-label sans">Brand Accent</text>
+        <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#1D4ED8 · Hover / Links</text>
+      </g>
+
+      <!-- Accent Glow -->
+      <g transform="translate(496, 0)">
+        <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="#3B82F6"/>
+        <text x="14" y="98" class="card-label sans">Neon Blue Glow</text>
+        <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#3B82F6 · Brilho / Foco</text>
+      </g>
+
+      <!-- Band White -->
+      <g transform="translate(744, 0)">
+        <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="14" y="98" class="card-label sans">Band White</text>
+        <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#FFFFFF · Masc / Infantil</text>
+      </g>
+
+      <!-- Band Gray -->
+      <g transform="translate(992, 0)">
+        <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="#EEF0F4" stroke="#CBD5E1"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="url(#dotGrid)"/>
+        <text x="14" y="98" class="card-label sans">Band Gray</text>
+        <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#EEF0F4 · Feminino</text>
+      </g>
+
+      <!-- Hero Dark -->
+      <g transform="translate(1240, 0)">
+        <rect width="232" height="128" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="70" rx="11" fill="#0B0D12"/>
+        <text x="14" y="98" class="card-label sans">Hero Deep</text>
+        <text x="14" y="114" class="mono" font-size="11" fill="#64748B">#0B0D12 · Scrim / Modal</text>
+      </g>
+    </g>
+
+    <!-- Row 2: Semantic & Neon Social -->
+    <g transform="translate(0, 212)">
+      <g>
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#F59E0B"/>
+        <text x="14" y="84" class="card-label sans">Mais Vendido</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#F59E0B · Badge Amber</text>
+      </g>
+      <g transform="translate(248, 0)">
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#10B981"/>
+        <text x="14" y="84" class="card-label sans">Novo / Online</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#10B981 · Chinelo On</text>
+      </g>
+      <g transform="translate(496, 0)">
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#DC2626"/>
+        <text x="14" y="84" class="card-label sans">Não Lida / Mic</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#DC2626 · Alerta Voz</text>
+      </g>
+      <g transform="translate(744, 0)">
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#E1306C"/>
+        <text x="14" y="84" class="card-label sans">Instagram Neon</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#E1306C · Footer Outline</text>
+      </g>
+      <g transform="translate(992, 0)">
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#25D366"/>
+        <text x="14" y="84" class="card-label sans">WhatsApp Neon</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#25D366 · Footer Outline</text>
+      </g>
+      <g transform="translate(1240, 0)">
+        <rect width="232" height="114" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <rect x="8" y="8" width="216" height="54" rx="10" fill="#1877F2"/>
+        <text x="14" y="84" class="card-label sans">Facebook Neon</text>
+        <text x="14" y="100" class="mono" font-size="11" fill="#64748B">#1877F2 · Footer Outline</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================= 03. TYPOGRAPHY ================= -->
+  <g transform="translate(64, 865)">
+    <text class="section-kicker" y="14">03 · Tipografia</text>
+    <text class="section-title display" y="46">Escala Tipográfica · Space Grotesk + Inter</text>
+
+    <rect y="68" width="1472" height="236" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+
+    <g transform="translate(36, 108)">
+      <text class="mono" font-size="11" fill="#2563EB" y="0">DISPLAY H1 · Space Grotesk Bold · 48–60px / 1.06</text>
+      <text class="display" font-size="40" font-weight="700" fill="#0F1115" y="42">Cada passo desenhado para o movimento.</text>
+
+      <line x1="0" y1="62" x2="1400" y2="62" stroke="#F1F5F9"/>
+
+      <text class="mono" font-size="11" fill="#2563EB" y="88">SECTION H2 · Space Grotesk Bold · 32–36px</text>
+      <text class="display" font-size="28" font-weight="700" fill="#0F1115" y="122">Masculino · Feminino · Infantil</text>
+
+      <line x1="0" y1="140" x2="1400" y2="140" stroke="#F1F5F9"/>
+
+      <g transform="translate(0, 166)">
+        <text class="mono" font-size="11" fill="#64748B" y="0">CARD TITLE · 16px Bold</text>
+        <text class="display" font-size="18" font-weight="700" fill="#0F1115" y="24">Ruby Hoop High</text>
+      </g>
+      <g transform="translate(320, 166)">
+        <text class="mono" font-size="11" fill="#64748B" y="0">BODY · Inter Regular · 14–16px</text>
+        <text class="sans" font-size="14" fill="#475569" y="24">Silhueta marcante cano alto com acolchoamento macio.</text>
+      </g>
+      <g transform="translate(900, 166)">
+        <text class="mono" font-size="11" fill="#64748B" y="0">PRICE · Inter ExtraBold · 18–24px</text>
+        <text class="sans" font-size="20" font-weight="800" fill="#0F1115" y="24">R$ 489,90</text>
+        <text class="sans" font-size="13" fill="#94A3B8" text-decoration="line-through" x="115" y="24">R$ 699,90</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================= 04. COMPONENTS & INTERACTIONS ================= -->
+  <g transform="translate(64, 1210)">
+    <text class="section-kicker" y="14">04 · Componentes &amp; Estados Interativos</text>
+    <text class="section-title display" y="46">Botões, Redes Neon, Mascote Chinelo &amp; Card de Produto</text>
+
+    <!-- Left column: Buttons & Socials & Mascot -->
+    <g transform="translate(0, 68)">
+      <!-- Buttons box -->
+      <rect width="720" height="175" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+      <text x="28" y="34" class="card-label sans">Botões &amp; Hover Animations (ease-in-out)</text>
+
+      <!-- Primary sweep -->
+      <rect x="28" y="54" width="210" height="44" rx="22" fill="#0F1115"/>
+      <text x="133" y="81" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#FFFFFF">Adicionar à sacola</text>
+      <text x="28" y="116" class="mono" font-size="10" fill="#64748B">.btn-sweep (esq → dir)</text>
+
+      <!-- Hover state sweep -->
+      <rect x="256" y="54" width="210" height="44" rx="22" fill="#1D4ED8"/>
+      <text x="361" y="81" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#FFFFFF">Ver mais (12 modelos) →</text>
+      <text x="256" y="116" class="mono" font-size="10" fill="#64748B">.btn-sweep:hover (#1D4ED8)</text>
+
+      <!-- Center expand -->
+      <rect x="484" y="54" width="208" height="44" rx="22" fill="#FFFFFF" stroke="#0F1115" stroke-width="1.5"/>
+      <text x="588" y="81" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#0F1115">Ver ofertas</text>
+      <text x="484" y="116" class="mono" font-size="10" fill="#64748B">.btn-center (centro → fora)</text>
+
+      <!-- Filter pills -->
+      <rect x="28" y="132" width="110" height="28" rx="14" fill="#0F1115"/>
+      <text x="83" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#FFFFFF">Todos (36)</text>
+      <rect x="148" y="132" width="116" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE"/>
+      <text x="206" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#1D4ED8">Masculino</text>
+      <rect x="274" y="132" width="110" height="28" rx="14" fill="#FFF1F2" stroke="#FECDD3"/>
+      <text x="329" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#E11D48">Feminino</text>
+      <rect x="394" y="132" width="100" height="28" rx="14" fill="#FFFBEB" stroke="#FDE68A"/>
+      <text x="444" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#B45309">Infantil</text>
+      <rect x="504" y="132" width="104" height="28" rx="14" fill="#F59E0B"/>
+      <text x="556" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">Mais vendido</text>
+      <rect x="618" y="132" width="74" height="28" rx="14" fill="#10B981"/>
+      <text x="655" y="150" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">Novo</text>
+
+      <!-- Footer Neon Social Buttons + Neon Card -->
+      <rect y="195" width="720" height="145" rx="20" fill="#0F1115" stroke="#1E293B"/>
+      <text x="28" y="228" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">Botões Sociais Neon (background: none) · Footer</text>
+
+      <rect x="28" y="248" width="146" height="40" rx="20" fill="none" stroke="#E1306C" stroke-width="1.8" filter="url(#neonIg)"/>
+      <text x="101" y="273" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FF699E">Instagram</text>
+
+      <rect x="190" y="248" width="146" height="40" rx="20" fill="none" stroke="#25D366" stroke-width="1.8" filter="url(#neonWa)"/>
+      <text x="263" y="273" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#4BE884">WhatsApp</text>
+
+      <rect x="352" y="248" width="146" height="40" rx="20" fill="none" stroke="#1877F2" stroke-width="1.8" filter="url(#neonFb)"/>
+      <text x="425" y="273" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#5CA2FF">Facebook</text>
+
+      <!-- Neon Feature Card preview -->
+      <rect x="524" y="222" width="168" height="96" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" filter="url(#neonBlue)"/>
+      <text x="542" y="256" class="display" font-size="15" font-weight="700" fill="#0F1115">Todo o Brasil</text>
+      <text x="542" y="276" class="sans" font-size="10.5" fill="#64748B">Quem Somos hover:</text>
+      <text x="542" y="293" class="mono" font-size="10" fill="#2563EB">scale(1.045) + neon</text>
+
+      <!-- Chinelo Mascot & Mic states -->
+      <rect y="360" width="720" height="122" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+      <text x="28" y="390" class="card-label sans">Mascote “Chinelo” · Estados Flutuantes &amp; Microfone</text>
+
+      <!-- Online green -->
+      <g transform="translate(52, 412)">
+        <circle cx="24" cy="24" r="24" fill="#0D3B9E" stroke="#FFFFFF" stroke-width="3" filter="url(#softShadow)"/>
+        <text x="24" y="30" text-anchor="middle" font-size="22">👟</text>
+        <circle cx="42" cy="7" r="7" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="64" y="21" class="card-label sans">Online</text>
+        <text x="64" y="37" class="card-sub sans">Sincronizado com float</text>
+      </g>
+
+      <!-- Unread red 1 -->
+      <g transform="translate(275, 412)">
+        <circle cx="24" cy="24" r="24" fill="#0D3B9E" stroke="#FFFFFF" stroke-width="3" filter="url(#softShadow)"/>
+        <text x="24" y="30" text-anchor="middle" font-size="22">👟</text>
+        <circle cx="43" cy="6" r="10" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="43" y="10" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+        <text x="64" y="21" class="card-label sans">Nova resposta</text>
+        <text x="64" y="37" class="card-sub sans">Contador dinâmico</text>
+      </g>
+
+      <!-- Mic recording -->
+      <g transform="translate(505, 412)">
+        <circle cx="24" cy="24" r="22" fill="#EF4444" stroke="#FCA5A5" stroke-width="5"/>
+        <rect x="20" y="13" width="8" height="14" rx="4" fill="#FFFFFF"/>
+        <path d="M16 24 a8 8 0 0 0 16 0" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="62" y="21" class="card-label sans">Mic pt-BR</text>
+        <text x="62" y="37" class="card-sub sans">Web Speech API</text>
+      </g>
+    </g>
+
+    <!-- Right column: Product Card Spec + Alternating Band System -->
+    <g transform="translate(756, 68)">
+      <!-- Product Card Wireframe -->
+      <rect width="340" height="482" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+      <rect x="0" y="0" width="340" height="225" rx="20" fill="#E6E7E9"/>
+      <rect x="0" y="190" width="340" height="35" fill="#E6E7E9"/>
+      <!-- Sneaker silhouette placeholder -->
+      <path d="M72 152 C95 148, 128 118, 152 100 C162 112, 188 122, 214 114 C228 126, 250 132, 266 138 C275 142, 276 158, 264 162 L78 162 C68 162, 64 156, 72 152 Z" fill="#0F1115"/>
+      <path d="M76 158 L266 158 C268 166, 262 170, 254 170 L82 170 C74 170, 72 164, 76 158 Z" fill="#2563EB"/>
+      <rect x="16" y="16" width="54" height="26" rx="13" fill="#0F1115"/>
+      <text x="43" y="33" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">-30%</text>
+      <rect x="242" y="16" width="82" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.92"/>
+      <text x="283" y="33" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#1E293B">Basquete</text>
+      <rect x="16" y="185" width="96" height="24" rx="12" fill="#F59E0B"/>
+      <text x="64" y="201" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#FFFFFF">MAIS VENDIDO</text>
+
+      <text x="22" y="256" class="sans" font-size="11" font-weight="700" letter-spacing="1.2" fill="#2563EB">FEMININO</text>
+      <text x="22" y="280" class="display" font-size="20" font-weight="700" fill="#0F1115">Ruby Hoop High</text>
+      <text x="22" y="302" class="sans" font-size="12" fill="#64748B">Cano alto marcante com amortecimento</text>
+      <text x="22" y="319" class="sans" font-size="12" fill="#64748B">macio e alta tração para quadras.</text>
+      <line x1="22" y1="336" x2="318" y2="336" stroke="#F1F5F9"/>
+      <text x="22" y="366" class="sans" font-size="22" font-weight="800" fill="#0F1115">R$ 489,90</text>
+      <text x="142" y="365" class="sans" font-size="13" fill="#94A3B8" text-decoration="line-through">R$ 699,90</text>
+      <text x="22" y="384" class="sans" font-size="11" fill="#64748B">ou 6x de R$ 81,65 sem juros</text>
+      <rect x="22" y="400" width="76" height="28" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="60" y="418" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#0F1115">Tam: 37 ▾</text>
+      <text x="318" y="418" text-anchor="end" class="sans" font-size="11" font-weight="700" fill="#2563EB">💬 Chinelo</text>
+      <rect x="22" y="436" width="296" height="34" rx="10" fill="#0F1115"/>
+      <text x="170" y="458" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFFFFF">Adicionar à sacola</text>
+
+      <!-- Editorial Alternating Bands + Tokens -->
+      <g transform="translate(364, 0)">
+        <rect width="352" height="282" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+        <text x="24" y="32" class="card-label sans">Faixas Editoriais Alternadas</text>
+
+        <rect x="24" y="48" width="304" height="62" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="38" y="75" class="sans" font-size="12" font-weight="700" fill="#1D4ED8">Masculino · #FFFFFF</text>
+        <text x="38" y="94" class="sans" font-size="11" fill="#64748B">Halo azul suave + marca d'água</text>
+        <text x="312" y="94" text-anchor="end" class="display" font-size="24" font-weight="800" fill="#0F1115" fill-opacity="0.08">MEN</text>
+
+        <rect x="24" y="122" width="304" height="62" rx="12" fill="#EEF0F4" stroke="#CBD5E1"/>
+        <rect x="24" y="122" width="304" height="62" rx="12" fill="url(#dotGrid)"/>
+        <text x="38" y="149" class="sans" font-size="12" font-weight="700" fill="#E11D48">Feminino · #EEF0F4</text>
+        <text x="38" y="168" class="sans" font-size="11" fill="#64748B">Pontilhado + brilho rosado sutil</text>
+        <text x="312" y="168" text-anchor="end" class="display" font-size="20" font-weight="800" fill="#0F1115" fill-opacity="0.09">WOMEN</text>
+
+        <rect x="24" y="196" width="304" height="62" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="38" y="223" class="sans" font-size="12" font-weight="700" fill="#B45309">Infantil · #FFFFFF</text>
+        <text x="38" y="242" class="sans" font-size="11" fill="#64748B">Halos azul/âmbar + segmento único</text>
+        <text x="312" y="242" text-anchor="end" class="display" font-size="24" font-weight="800" fill="#0F1115" fill-opacity="0.08">KIDS</text>
+
+        <!-- Motion & Radii tokens -->
+        <rect y="302" width="352" height="180" rx="20" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#softShadow)"/>
+        <text x="24" y="334" class="card-label sans">Tokens de Raio &amp; Animação</text>
+        <text x="24" y="362" class="mono" font-size="11" fill="#334155">• Pill / CTA:      rounded-full (9999px)</text>
+        <text x="24" y="384" class="mono" font-size="11" fill="#334155">• Modais / Banner: rounded-3xl (24px)</text>
+        <text x="24" y="406" class="mono" font-size="11" fill="#334155">• Cards Produto:   rounded-2xl (16px)</text>
+        <text x="24" y="428" class="mono" font-size="11" fill="#2563EB">• Fly-to-Cart:     0.68s cubic-bezier</text>
+        <text x="24" y="450" class="mono" font-size="11" fill="#2563EB">• Hero Ken Burns:  8s zoom-in / out</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================= FOOTER STRIP ================= -->
+  <rect x="0" y="1828" width="1600" height="72" fill="#0F1115"/>
+  <text x="64" y="1870" class="sans" font-size="13" fill="#CBD5E1">VÉRTICE Calçados · Design System Oficial · Baseado nas páginas index.html, produtos.html, ofertas.html, quem-somos.html e checkout.html</text>
+  <text x="1536" y="1870" text-anchor="end" class="mono" font-size="12" fill="#60A5FA">1600 × 1900 px · Vector SVG + PNG</text>
+</svg>
