@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2180" width="1600" height="2180">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap');
+      .display-xl { font-family: 'Barlow', 'DejaVu Sans', sans-serif; font-weight: 800; font-size: 46px; letter-spacing: -0.02em; }
+      .display-lg { font-family: 'Barlow', 'DejaVu Sans', sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.015em; }
+      .display-md { font-family: 'Barlow', 'DejaVu Sans', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; }
+      .display-sm { font-family: 'Barlow', 'DejaVu Sans', sans-serif; font-weight: 700; font-size: 18px; }
+      .ui-lg { font-family: 'DM Sans', 'DejaVu Sans', sans-serif; font-weight: 500; font-size: 18px; }
+      .ui-md { font-family: 'DM Sans', 'DejaVu Sans', sans-serif; font-weight: 400; font-size: 15px; }
+      .ui-bold { font-family: 'DM Sans', 'DejaVu Sans', sans-serif; font-weight: 700; font-size: 15px; }
+      .ui-sm { font-family: 'DM Sans', 'DejaVu Sans', sans-serif; font-weight: 400; font-size: 13px; }
+      .ui-btn { font-family: 'DM Sans', 'DejaVu Sans', sans-serif; font-weight: 700; font-size: 14px; }
+      .mono-md { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; font-weight: 600; font-size: 15px; }
+      .mono-sm { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; font-weight: 500; font-size: 13px; }
+      .mono-xs { font-family: 'JetBrains Mono', 'DejaVu Sans Mono', monospace; font-weight: 600; font-size: 11px; }
+    </style>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1600" height="2180" fill="#F4F6F8"/>
+
+  <!-- HEADER BANNER -->
+  <rect x="0" y="0" width="1600" height="224" fill="#0F1114"/>
+  <rect x="0" y="0" width="1600" height="224" fill="url(#grid)"/>
+  <rect x="0" y="220" width="1600" height="4" fill="#44FFD1"/>
+
+  <!-- Logo & Title -->
+  <g transform="translate(60, 56)">
+    <!-- Lightning Mark -->
+    <rect x="0" y="4" width="52" height="52" rx="10" fill="#FDE047"/>
+    <path d="M29 13 L16 32 H26 L23 47 L37 27 H27 Z" fill="#0F1114"/>
+    <text x="70" y="34" class="display-xl" fill="#FFFFFF">ELETRONS TEC</text>
+    <text x="72" y="64" class="ui-lg" fill="#94A3B8">Design System · Elétrica Residencial, Iluminação LED e Soluções Técnicas</text>
+  </g>
+
+  <!-- Header Right Badges -->
+  <g transform="translate(1070, 62)">
+    <rect x="0" y="0" width="136" height="34" rx="6" fill="#1E242B" stroke="#353E46" stroke-width="1.2"/>
+    <circle cx="18" cy="17" r="4.5" fill="#44FFD1"/>
+    <text x="32" y="22" class="mono-sm" fill="#44FFD1">NBR 5410</text>
+
+    <rect x="150" y="0" width="96" height="34" rx="6" fill="#1E242B" stroke="#353E46" stroke-width="1.2"/>
+    <text x="168" y="22" class="mono-sm" fill="#FDE047">TRT ATIVO</text>
+
+    <rect x="260" y="0" width="210" height="34" rx="6" fill="#1E242B" stroke="#353E46" stroke-width="1.2"/>
+    <text x="278" y="22" class="mono-sm" fill="#F8FAFC">DESIGN SYSTEM v1.0</text>
+
+    <text x="0" y="64" class="ui-sm" fill="#94A3B8">Origem: meuajudante.com.br/pro/EletrosTec · Ferraz de Vasconcelos - SP</text>
+  </g>
+
+  <!-- SECTION 1: COLOR PALETTE -->
+  <g transform="translate(60, 268)">
+    <rect x="0" y="0" width="4" height="28" rx="2" fill="#0D9488"/>
+    <text x="16" y="22" class="display-lg" fill="#0F1114">01. Paleta de Cores (Evoluída do Site Atual)</text>
+    <text x="690" y="20" class="ui-md" fill="#526066">Contraste acessível WCAG AA/AAA · Menta (#44FFD1) e Amarelo (#FDE047) restritos ao fundo escuro</text>
+  </g>
+  
+    <g transform="translate(60, 320)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#0F1114"/>
+      <rect x="22" y="22" width="104" height="24" rx="5" fill="#353E46"/>
+      <text x="31" y="38" class="mono-xs" fill="#F8FAFC">BASE ESCURA</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#0F1114</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">surface-dark</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Hero, header e rodapé</text>
+    </g>
+    
+    <g transform="translate(360, 320)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#353E46"/>
+      <rect x="22" y="22" width="80" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#F8FAFC">ELEVAÇÃO</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#353E46</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">surface-slate</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Cards e bordas no escuro</text>
+    </g>
+    
+    <g transform="translate(660, 320)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#526066"/>
+      <rect x="22" y="22" width="80" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#FFFFFF">TEXTO AA</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#526066</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">ink-secondary</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Textos de apoio (AA 6.4:1)</text>
+    </g>
+    
+    <g transform="translate(960, 320)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#F4F6F8" stroke="#CBD5E1" stroke-width="1"/>
+      <rect x="22" y="22" width="104" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#FFFFFF">FUNDO SUAVE</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#F4F6F8</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">surface-muted</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Seções alternadas claras</text>
+    </g>
+    
+    <g transform="translate(1260, 320)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <rect x="22" y="22" width="96" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#FFFFFF">BASE CLARA</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#FFFFFF</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">surface-light</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Cards, leitura e formulários</text>
+    </g>
+    
+    <g transform="translate(60, 536)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#FDE047"/>
+      <rect x="22" y="22" width="96" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#FDE047">CTA ESCURO</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#FDE047</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">accent-volt</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">CTA principal no escuro</text>
+    </g>
+    
+    <g transform="translate(360, 536)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#D97706"/>
+      <rect x="22" y="22" width="80" height="24" rx="5" fill="#FFFFFF"/>
+      <text x="31" y="38" class="mono-xs" fill="#92400E">CAPA LED</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#D97706</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">accent-amber</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">LED quente / selos no claro</text>
+    </g>
+    
+    <g transform="translate(660, 536)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#44FFD1"/>
+      <rect x="22" y="22" width="112" height="24" rx="5" fill="#0F1114"/>
+      <text x="31" y="38" class="mono-xs" fill="#44FFD1">SÓ NO ESCURO</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#44FFD1</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">accent-mint</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Acento técnico só no escuro</text>
+    </g>
+    
+    <g transform="translate(960, 536)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#0D9488"/>
+      <rect x="22" y="22" width="80" height="24" rx="5" fill="#FFFFFF"/>
+      <text x="31" y="38" class="mono-xs" fill="#115E59">CLARO AA</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#0D9488</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">accent-teal</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Links e ícones no claro</text>
+    </g>
+    
+    <g transform="translate(1260, 536)">
+      <rect x="0" y="0" width="278" height="192" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+      <rect x="12" y="12" width="254" height="92" rx="8" fill="#075E54"/>
+      <rect x="22" y="22" width="88" height="24" rx="5" fill="#FFFFFF"/>
+      <text x="31" y="38" class="mono-xs" fill="#075E54">CONVERSÃO</text>
+      <text x="14" y="132" class="mono-md" fill="#0F1114">#075E54</text>
+      <text x="14" y="154" class="ui-bold" fill="#0F1114">whatsapp</text>
+      <text x="14" y="175" class="ui-sm" fill="#526066">Ação direta de orçamento</text>
+    </g>
+    
+
+  <!-- SECTION 2: TYPOGRAPHY -->
+  <g transform="translate(60, 772)">
+    <rect x="0" y="0" width="4" height="28" rx="2" fill="#D97706"/>
+    <text x="16" y="22" class="display-lg" fill="#0F1114">02. Tipografia &amp; Hierarquia</text>
+  </g>
+
+  <!-- Left Card: Font Families -->
+  <g transform="translate(60, 820)">
+    <rect x="0" y="0" width="728" height="390" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Barlow -->
+    <text x="28" y="42" class="mono-xs" fill="#0D9488">DISPLAY / TÍTULOS · GOOGLE FONTS</text>
+    <text x="28" y="84" class="display-xl" fill="#0F1114">Barlow Bold 700 / 800</text>
+    <text x="28" y="112" class="ui-sm" fill="#526066">Geometria técnica e firme para headlines, números e chamadas de serviço.</text>
+    <line x1="28" y1="132" x2="700" y2="132" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- DM Sans -->
+    <text x="28" y="164" class="mono-xs" fill="#0D9488">CORPO / INTERFACE · GOOGLE FONTS</text>
+    <text x="28" y="200" style="font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 28px;" fill="#0F1114">DM Sans Regular 400 / Medium 500</text>
+    <text x="28" y="228" class="ui-sm" fill="#526066">Leitura confortável no celular para descrições de serviços, avaliações e formulários.</text>
+    <line x1="28" y1="248" x2="700" y2="248" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- JetBrains Mono -->
+    <text x="28" y="280" class="mono-xs" fill="#0D9488">DADOS TÉCNICOS · GOOGLE FONTS</text>
+    <text x="28" y="314" style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 22px;" fill="#0F1114">JetBrains Mono · NBR 5410 · 220V · TRT</text>
+    <text x="28" y="344" class="ui-sm" fill="#526066">Uso exclusivo para normas técnicas, tensões, códigos de serviço e CNPJ.</text>
+  </g>
+
+  <!-- Right Card: Type Scale -->
+  <g transform="translate(812, 820)">
+    <rect x="0" y="0" width="728" height="390" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="28" y="42" class="mono-xs" fill="#D97706">ESCALA TIPOGRÁFICA APLICADA</text>
+
+    <text x="28" y="88" class="mono-xs" fill="#526066">H1 · 52px</text>
+    <text x="128" y="92" style="font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 28px;" fill="#0F1114">Elétrica segura na NBR 5410</text>
+    <line x1="28" y1="112" x2="700" y2="112" stroke="#F1F5F9" stroke-width="1"/>
+
+    <text x="28" y="152" class="mono-xs" fill="#526066">H2 · 36px</text>
+    <text x="128" y="156" style="font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 24px;" fill="#0F1114">Serviços Residenciais e Técnicos</text>
+    <line x1="28" y1="176" x2="700" y2="176" stroke="#F1F5F9" stroke-width="1"/>
+
+    <text x="28" y="212" class="mono-xs" fill="#526066">H3 · 18px</text>
+    <text x="128" y="214" class="display-sm" fill="#0F1114">Instalação de Iluminação e Perfil de LED</text>
+    <line x1="28" y1="234" x2="700" y2="234" stroke="#F1F5F9" stroke-width="1"/>
+
+    <text x="28" y="272" class="mono-xs" fill="#526066">Body · 16px</text>
+    <text x="128" y="272" class="ui-md" fill="#334155">Dimensionamento completo de conduítes, quadro de distribuição,</text>
+    <text x="128" y="294" class="ui-md" fill="#334155">condutores e dispositivos de proteção para sua residência.</text>
+    <line x1="28" y1="314" x2="700" y2="314" stroke="#F1F5F9" stroke-width="1"/>
+
+    <text x="28" y="352" class="mono-xs" fill="#526066">Mono · 13px</text>
+    <rect x="128" y="333" width="376" height="28" rx="6" fill="#0F1114"/>
+    <text x="142" y="352" class="mono-sm" fill="#44FFD1">CNPJ 39.151.109/0001-65 · NBR 5410 · TRT</text>
+  </g>
+
+  <!-- SECTION 3: SPACING & RADIUS -->
+  <g transform="translate(60, 1252)">
+    <rect x="0" y="0" width="4" height="28" rx="2" fill="#0D9488"/>
+    <text x="16" y="22" class="display-lg" fill="#0F1114">03. Espaçamento (Base 8px) &amp; Raios de Borda</text>
+  </g>
+
+  <!-- Left Card: Spacing -->
+  <g transform="translate(60, 1298)">
+    <rect x="0" y="0" width="728" height="330" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="28" y="42" class="mono-xs" fill="#0D9488">ESCALA DE ESPAÇAMENTO · GRID 12 COLUNAS (MAX 1200PX)</text>
+    
+      <text x="28" y="86" class="mono-sm" fill="#526066">--space-1</text>
+      <rect x="148" y="72" width="12" height="18" rx="4" fill="#0D9488"/>
+      <text x="170" y="86" class="mono-sm" fill="#0F1114">4px</text>
+    
+      <text x="28" y="116" class="mono-sm" fill="#526066">--space-2</text>
+      <rect x="148" y="102" width="24" height="18" rx="4" fill="#0D9488"/>
+      <text x="182" y="116" class="mono-sm" fill="#0F1114">8px</text>
+    
+      <text x="28" y="146" class="mono-sm" fill="#526066">--space-3</text>
+      <rect x="148" y="132" width="36" height="18" rx="4" fill="#0D9488"/>
+      <text x="194" y="146" class="mono-sm" fill="#0F1114">12px</text>
+    
+      <text x="28" y="176" class="mono-sm" fill="#526066">--space-4</text>
+      <rect x="148" y="162" width="48" height="18" rx="4" fill="#0D9488"/>
+      <text x="206" y="176" class="mono-sm" fill="#0F1114">16px</text>
+    
+      <text x="28" y="206" class="mono-sm" fill="#526066">--space-6</text>
+      <rect x="148" y="192" width="72" height="18" rx="4" fill="#0D9488"/>
+      <text x="230" y="206" class="mono-sm" fill="#0F1114">24px</text>
+    
+      <text x="28" y="236" class="mono-sm" fill="#526066">--space-8</text>
+      <rect x="148" y="222" width="96" height="18" rx="4" fill="#0D9488"/>
+      <text x="254" y="236" class="mono-sm" fill="#0F1114">32px</text>
+    
+      <text x="28" y="266" class="mono-sm" fill="#526066">--space-12</text>
+      <rect x="148" y="252" width="144" height="18" rx="4" fill="#0D9488"/>
+      <text x="302" y="266" class="mono-sm" fill="#0F1114">48px</text>
+    
+      <text x="28" y="296" class="mono-sm" fill="#526066">--space-16</text>
+      <rect x="148" y="282" width="192" height="18" rx="4" fill="#0D9488"/>
+      <text x="350" y="296" class="mono-sm" fill="#0F1114">64px</text>
+    
+  </g>
+
+  <!-- Right Card: Border Radius & Surface Rules -->
+  <g transform="translate(812, 1298)">
+    <rect x="0" y="0" width="728" height="330" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="28" y="42" class="mono-xs" fill="#D97706">RAIOS DE BORDA HIERÁRQUICOS</text>
+
+    <!-- 3 Radius boxes -->
+    <g transform="translate(28, 66)">
+      <rect x="0" y="0" width="206" height="106" rx="6" fill="#F4F6F8" stroke="#0D9488" stroke-width="2"/>
+      <text x="16" y="42" class="mono-md" fill="#0F1114">--radius-sm</text>
+      <text x="16" y="66" class="display-md" fill="#0D9488">6px</text>
+      <text x="16" y="90" class="ui-sm" fill="#526066">Badges e tags NBR</text>
+
+      <rect x="232" y="0" width="206" height="106" rx="8" fill="#F4F6F8" stroke="#D97706" stroke-width="2"/>
+      <text x="248" y="42" class="mono-md" fill="#0F1114">--radius-md</text>
+      <text x="248" y="66" class="display-md" fill="#D97706">8px</text>
+      <text x="248" y="90" class="ui-sm" fill="#526066">Botões e campos</text>
+
+      <rect x="464" y="0" width="206" height="106" rx="12" fill="#F4F6F8" stroke="#0F1114" stroke-width="2"/>
+      <text x="480" y="42" class="mono-md" fill="#0F1114">--radius-lg</text>
+      <text x="480" y="66" class="display-md" fill="#0F1114">12px</text>
+      <text x="480" y="90" class="ui-sm" fill="#526066">Cards e containers</text>
+    </g>
+
+    <!-- Contrast & Touch rules box -->
+    <rect x="28" y="198" width="672" height="106" rx="8" fill="#0F1114"/>
+    <text x="48" y="228" class="mono-xs" fill="#44FFD1">REGRAS DE ACESSIBILIDADE E UX (UI/UX PRO MAX)</text>
+    <text x="48" y="254" class="ui-sm" fill="#F8FAFC">• Contraste mínimo 4.5:1 em todo texto · Alvos de toque ≥ 44×44px no mobile</text>
+    <text x="48" y="276" class="ui-sm" fill="#F8FAFC">• Ícones SVG técnicos (sem emoji nem ícone repetido) · Focus-visible em botões e inputs</text>
+    <text x="48" y="296" class="ui-sm" fill="#94A3B8">• Respeita prefers-reduced-motion · Zero rolagem horizontal a partir de 375px</text>
+  </g>
+
+  <!-- SECTION 4: UI COMPONENTS -->
+  <g transform="translate(60, 1672)">
+    <rect x="0" y="0" width="4" height="28" rx="2" fill="#D97706"/>
+    <text x="16" y="22" class="display-lg" fill="#0F1114">04. Componentes de Interface (UI Kit)</text>
+  </g>
+
+  <!-- Left: Buttons & Badges -->
+  <g transform="translate(60, 1718)">
+    <!-- Dark surface buttons -->
+    <rect x="0" y="0" width="728" height="168" rx="12" fill="#0F1114"/>
+    <text x="28" y="34" class="mono-xs" fill="#44FFD1">BOTÕES &amp; TAGS SOBRE FUNDO ESCURO (#0F1114)</text>
+
+    <!-- Primary Volt CTA -->
+    <rect x="28" y="54" width="230" height="46" rx="8" fill="#FDE047"/>
+    <text x="58" y="82" class="ui-btn" fill="#0F1114">Solicitar Orçamento</text>
+
+    <!-- WhatsApp CTA -->
+    <rect x="276" y="54" width="218" height="46" rx="8" fill="#075E54"/>
+    <text x="304" y="82" class="ui-btn" fill="#FFFFFF">Chamar no WhatsApp</text>
+
+    <!-- Secondary Dark -->
+    <rect x="512" y="54" width="186" height="46" rx="8" fill="none" stroke="#44FFD1" stroke-width="1.5"/>
+    <text x="550" y="82" class="ui-btn" fill="#44FFD1">Ver Serviços</text>
+
+    <!-- Dark badges -->
+    <rect x="28" y="118" width="114" height="28" rx="6" fill="#1E242B" stroke="#353E46"/>
+    <text x="44" y="137" class="mono-xs" fill="#44FFD1">NBR 5410</text>
+    <rect x="154" y="118" width="136" height="28" rx="6" fill="#1E242B" stroke="#353E46"/>
+    <text x="170" y="137" class="mono-xs" fill="#FDE047">EMISSÃO TRT</text>
+    <rect x="302" y="118" width="168" height="28" rx="6" fill="#1E242B" stroke="#353E46"/>
+    <text x="318" y="137" class="mono-xs" fill="#F8FAFC">ATENDIMENTO LOCAL</text>
+
+    <!-- Light surface buttons -->
+    <rect x="0" y="186" width="728" height="174" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="28" y="220" class="mono-xs" fill="#0D9488">BOTÕES &amp; TAGS SOBRE FUNDO CLARO (#FFFFFF)</text>
+
+    <rect x="28" y="240" width="224" height="46" rx="8" fill="#0F1114"/>
+    <text x="56" y="268" class="ui-btn" fill="#FFFFFF">Pedir Orçamento</text>
+
+    <rect x="270" y="240" width="214" height="46" rx="8" fill="#075E54"/>
+    <text x="296" y="268" class="ui-btn" fill="#FFFFFF">Falar no WhatsApp</text>
+
+    <rect x="502" y="240" width="196" height="46" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5"/>
+    <text x="536" y="268" class="ui-btn" fill="#0F766E">Ver Avaliações</text>
+
+    <!-- Light badges -->
+    <rect x="28" y="306" width="154" height="28" rx="6" fill="#FEF3C7"/>
+    <text x="42" y="325" class="mono-xs" fill="#92400E">ILUMINAÇÃO LED</text>
+    <rect x="196" y="306" width="166" height="28" rx="6" fill="#CCFBF1"/>
+    <text x="210" y="325" class="mono-xs" fill="#115E59">TÉCNICO &amp; CARGA</text>
+    <rect x="376" y="306" width="142" height="28" rx="6" fill="#F1F5F9"/>
+    <text x="392" y="325" class="mono-xs" fill="#334155">RESIDENCIAL</text>
+  </g>
+
+  <!-- Right: Service Card & Review Card -->
+  <g transform="translate(812, 1718)">
+    <!-- Service Card Preview -->
+    <rect x="0" y="0" width="728" height="196" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <rect x="24" y="24" width="48" height="48" rx="10" fill="#FEF3C7"/>
+    <path d="M51 34 L39 50 H48 L45 62 L58 46 H49 Z" fill="#D97706"/>
+
+    <rect x="556" y="24" width="148" height="26" rx="6" fill="#CCFBF1"/>
+    <text x="570" y="41" class="mono-xs" fill="#115E59">TÉCNICO · TRT</text>
+
+    <text x="88" y="45" class="display-md" fill="#0F1114">Acréscimo de Carga &amp; Emissão de TRT</text>
+    <text x="88" y="68" class="ui-sm" fill="#526066">Cálculo técnico para ar-condicionado, aquecedores e novos circuitos</text>
+    <text x="24" y="114" class="ui-md" fill="#334155">Dimensionamento completo de disjuntores, fiação e quadro conforme NBR 5410,</text>
+    <text x="24" y="136" class="ui-md" fill="#334155">evitando sobrecarga e garantindo documentação técnica regularizada.</text>
+    <text x="24" y="172" class="ui-btn" fill="#0D9488">Pedir orçamento deste serviço →</text>
+
+    <!-- Review Card Preview -->
+    <rect x="0" y="214" width="728" height="146" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+    <text x="24" y="248" style="font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 18px;" fill="#D97706">★★★★★</text>
+    <text x="128" y="247" class="mono-xs" fill="#526066">5.0 · AVALIAÇÃO REAL DE CLIENTE</text>
+    <text x="24" y="284" class="ui-md" fill="#0F1114">“Profissional 100% qualificado e comprometido, trabalhando com excelência,</text>
+    <text x="24" y="306" class="ui-md" fill="#0F1114">cuidado e rapidez! Serviço excepcional.”</text>
+    <text x="24" y="338" class="ui-bold" fill="#0F1114">Gabriel Lopes</text>
+    <text x="142" y="338" class="ui-sm" fill="#526066">· Cliente verificado Eletrons Tec</text>
+  </g>
+
+  <!-- FOOTER -->
+  <line x1="60" y1="2120" x2="1540" y2="2120" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="60" y="2152" class="mono-xs" fill="#526066">ELETRONS TEC · DESIGN SYSTEM SPEC BOARD v1.0</text>
+  <text x="1152" y="2152" class="mono-xs" fill="#526066">PALETA EXTRAÍDA DE MEUAJUDANTE.COM.BR/PRO/ELETROSTEC</text>
+</svg>
