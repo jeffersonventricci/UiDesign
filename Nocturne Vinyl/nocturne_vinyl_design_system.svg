@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070A15"/>
+      <stop offset="55%" stop-color="#0B0F1F"/>
+      <stop offset="100%" stop-color="#120E18"/>
+    </linearGradient>
+    <radialGradient id="auraCyan" cx="12%" cy="6%" r="48%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraAmber" cx="90%" cy="14%" r="42%">
+      <stop offset="0%" stop-color="#E8A849" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E8A849" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraMag" cx="76%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#FF2DA6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF2DA6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ledBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="35%" stop-color="#9B5CFF"/>
+      <stop offset="68%" stop-color="#FF2DA6"/>
+      <stop offset="100%" stop-color="#E8A849"/>
+    </linearGradient>
+    <linearGradient id="btnCyber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#9B5CFF"/>
+    </linearGradient>
+    <linearGradient id="btnSteam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8A849"/>
+      <stop offset="100%" stop-color="#CF6B35"/>
+    </linearGradient>
+    <radialGradient id="vinylLabel" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#F7D288"/>
+      <stop offset="50%" stop-color="#E8A849"/>
+      <stop offset="100%" stop-color="#CF6B35"/>
+    </radialGradient>
+    <radialGradient id="vinylLabelCyber" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="55%" stop-color="#9B5CFF"/>
+      <stop offset="100%" stop-color="#FF2DA6"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1600" height="1120" fill="url(#bgGrad)"/>
+  <rect width="1600" height="1120" fill="url(#auraCyan)"/>
+  <rect width="1600" height="1120" fill="url(#auraAmber)"/>
+  <rect width="1600" height="1120" fill="url(#auraMag)"/>
+  <rect x="0" y="0" width="1600" height="5" fill="url(#ledBar)"/>
+
+  <!-- Cabeçalho -->
+  <g transform="translate(56,42)">
+    <g transform="translate(0,4)">
+      <rect width="60" height="60" rx="16" fill="#0E1322" stroke="#E8A849" stroke-width="1.8"/>
+      <circle cx="30" cy="30" r="20" fill="#171A26" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+      <circle cx="30" cy="30" r="14" fill="none" stroke="rgba(0,229,255,0.35)" stroke-width="1"/>
+      <circle cx="30" cy="30" r="7" fill="url(#vinylLabelCyber)"/>
+      <circle cx="30" cy="30" r="2.2" fill="#0E1322"/>
+    </g>
+    <text x="78" y="34" fill="#F4F6FF" font-family="Syne, Space Grotesk, system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.8">Nocturne Vinyl — Design System</text>
+    <text x="78" y="58" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13">Steampunk 80s × Cyberpunk 2077  |  Dark &amp; Light  |  Web, Landing Page &amp; Android (com.nocturnevinyl.app)</text>
+    <rect x="1296" y="14" width="192" height="36" rx="18" fill="rgba(0,229,255,0.12)" stroke="#00E5FF" stroke-width="1.2"/>
+    <text x="1392" y="37" text-anchor="middle" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">v2.0  •  SVG / PNG</text>
+  </g>
+
+  <line x1="56" y1="128" x2="1544" y2="128" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+  <!-- COLUNA ESQUERDA: 4 PALETAS -->
+  <g transform="translate(56,154)">
+    <rect width="730" height="530" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">01 // PALETA DE CORES (4 TEMAS COMBINÁVEIS)</text>
+
+    <text x="28" y="68" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Cyberpunk 2077 — Dark</text>
+    
+        <g transform="translate(28,80)">
+          <rect width="86" height="52" rx="10" fill="#060913" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#060913</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg</text>
+        </g>
+
+        <g transform="translate(124,80)">
+          <rect width="86" height="52" rx="10" fill="#0B1124" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#0B1124</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg-2</text>
+        </g>
+
+        <g transform="translate(220,80)">
+          <rect width="86" height="52" rx="10" fill="#F0F5FF" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#F0F5FF</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--text</text>
+        </g>
+
+        <g transform="translate(316,80)">
+          <rect width="86" height="52" rx="10" fill="#98A9CC" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#98A9CC</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--muted</text>
+        </g>
+
+        <g transform="translate(412,80)">
+          <rect width="86" height="52" rx="10" fill="#00E5FF" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#00E5FF</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent</text>
+        </g>
+
+        <g transform="translate(508,80)">
+          <rect width="86" height="52" rx="10" fill="#FF2DA6" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#FF2DA6</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-2</text>
+        </g>
+
+        <g transform="translate(604,80)">
+          <rect width="86" height="52" rx="10" fill="#9B5CFF" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#9B5CFF</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-3</text>
+        </g>
+
+    <text x="28" y="184" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Cyberpunk 2077 — Light</text>
+    
+        <g transform="translate(28,196)">
+          <rect width="86" height="52" rx="10" fill="#EDF2FF" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#EDF2FF</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg</text>
+        </g>
+
+        <g transform="translate(124,196)">
+          <rect width="86" height="52" rx="10" fill="#E0E8FC" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#E0E8FC</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg-2</text>
+        </g>
+
+        <g transform="translate(220,196)">
+          <rect width="86" height="52" rx="10" fill="#11182E" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#11182E</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--text</text>
+        </g>
+
+        <g transform="translate(316,196)">
+          <rect width="86" height="52" rx="10" fill="#4B5A82" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#4B5A82</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--muted</text>
+        </g>
+
+        <g transform="translate(412,196)">
+          <rect width="86" height="52" rx="10" fill="#007C9E" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#007C9E</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent</text>
+        </g>
+
+        <g transform="translate(508,196)">
+          <rect width="86" height="52" rx="10" fill="#C01275" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#C01275</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-2</text>
+        </g>
+
+        <g transform="translate(604,196)">
+          <rect width="86" height="52" rx="10" fill="#6437D6" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#6437D6</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-3</text>
+        </g>
+
+    <text x="28" y="300" fill="#F6ECDB" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Steampunk 80s — Dark</text>
+    
+        <g transform="translate(28,312)">
+          <rect width="86" height="52" rx="10" fill="#0E0A07" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#0E0A07</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg</text>
+        </g>
+
+        <g transform="translate(124,312)">
+          <rect width="86" height="52" rx="10" fill="#17100B" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#17100B</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg-2</text>
+        </g>
+
+        <g transform="translate(220,312)">
+          <rect width="86" height="52" rx="10" fill="#F6ECDB" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#F6ECDB</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--text</text>
+        </g>
+
+        <g transform="translate(316,312)">
+          <rect width="86" height="52" rx="10" fill="#C2AE92" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#C2AE92</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--muted</text>
+        </g>
+
+        <g transform="translate(412,312)">
+          <rect width="86" height="52" rx="10" fill="#E8A849" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#E8A849</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent</text>
+        </g>
+
+        <g transform="translate(508,312)">
+          <rect width="86" height="52" rx="10" fill="#CF6B35" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#CF6B35</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-2</text>
+        </g>
+
+        <g transform="translate(604,312)">
+          <rect width="86" height="52" rx="10" fill="#F7D288" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#F7D288</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-3</text>
+        </g>
+
+    <text x="28" y="416" fill="#F6ECDB" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Steampunk 80s — Light</text>
+    
+        <g transform="translate(28,428)">
+          <rect width="86" height="52" rx="10" fill="#F6EFE2" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#F6EFE2</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg</text>
+        </g>
+
+        <g transform="translate(124,428)">
+          <rect width="86" height="52" rx="10" fill="#EDE1CC" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#EDE1CC</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--bg-2</text>
+        </g>
+
+        <g transform="translate(220,428)">
+          <rect width="86" height="52" rx="10" fill="#24190E" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#24190E</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--text</text>
+        </g>
+
+        <g transform="translate(316,428)">
+          <rect width="86" height="52" rx="10" fill="#66513A" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#66513A</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--muted</text>
+        </g>
+
+        <g transform="translate(412,428)">
+          <rect width="86" height="52" rx="10" fill="#B8671C" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#B8671C</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent</text>
+        </g>
+
+        <g transform="translate(508,428)">
+          <rect width="86" height="52" rx="10" fill="#8C3F14" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#8C3F14</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-2</text>
+        </g>
+
+        <g transform="translate(604,428)">
+          <rect width="86" height="52" rx="10" fill="#D98C38" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+          <text x="0" y="67" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600">#D98C38</text>
+          <text x="0" y="80" fill="#8C99B8" font-family="Space Grotesk, system-ui, sans-serif" font-size="9.5">--accent-3</text>
+        </g>
+  </g>
+
+  <!-- COLUNA DIREITA SUPERIOR: TIPOGRAFIA -->
+  <g transform="translate(814,154)">
+    <rect width="730" height="252" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#E8A849" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">02 // TIPOGRAFIA &amp; HIERARQUIA</text>
+
+    <text x="28" y="88" fill="#F4F6FF" font-family="Syne, Space Grotesk, system-ui, sans-serif" font-size="38" font-weight="800" letter-spacing="-1">Syne Display 800</text>
+    <text x="530" y="82" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Títulos • Logo</text>
+    <line x1="28" y1="108" x2="702" y2="108" stroke="rgba(255,255,255,0.08)"/>
+
+    <text x="28" y="152" fill="#F4F6FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="24" font-weight="600">Space Grotesk 400–700</text>
+    <text x="530" y="148" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Corpo • Botões • UI</text>
+    <line x1="28" y1="172" x2="702" y2="172" stroke="rgba(255,255,255,0.08)"/>
+
+    <text x="28" y="216" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18" font-weight="600">JetBrains Mono 500–600 • #00E5FF</text>
+    <text x="530" y="214" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Badges • Relógio • HEX</text>
+  </g>
+
+  <!-- COLUNA DIREITA INFERIOR: COMPONENTES & BOTÕES -->
+  <g transform="translate(814,432)">
+    <rect width="730" height="252" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#FF2DA6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">03 // BOTÕES, COMPONENTES &amp; VINIL</text>
+
+    <!-- Botões -->
+    <g transform="translate(28,62)">
+      <rect width="176" height="44" rx="12" fill="url(#btnCyber)"/>
+      <text x="88" y="27" text-anchor="middle" fill="#07101D" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700">▶ Abrir Web App</text>
+    </g>
+    <g transform="translate(220,62)">
+      <rect width="176" height="44" rx="12" fill="url(#btnSteam)"/>
+      <text x="88" y="27" text-anchor="middle" fill="#1B1106" font-family="Space Grotesk, system-ui, sans-serif" font-size="14" font-weight="700">⬇ Baixar APK</text>
+    </g>
+    <g transform="translate(412,62)">
+      <rect width="140" height="44" rx="12" fill="#0D1428" stroke="#00E5FF" stroke-width="1.5"/>
+      <text x="70" y="27" text-anchor="middle" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="600">Borda Neon</text>
+    </g>
+
+    <!-- Pílulas -->
+    <g transform="translate(28,128)">
+      <rect width="148" height="32" rx="16" fill="rgba(0,229,255,0.12)" stroke="rgba(0,229,255,0.45)"/>
+      <circle cx="16" cy="16" r="4" fill="#00E5FF"/>
+      <text x="28" y="20" fill="#F0F5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Cyberpunk 2077</text>
+
+      <rect x="162" width="140" height="32" rx="16" fill="rgba(232,168,73,0.14)" stroke="rgba(232,168,73,0.5)"/>
+      <circle cx="178" cy="16" r="4" fill="#E8A849"/>
+      <text x="190" y="20" fill="#F6ECDB" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Steampunk 80s</text>
+
+      <rect x="316" width="112" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
+      <text x="372" y="20" text-anchor="middle" fill="#E6ECFA" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Dark / Light</text>
+    </g>
+
+    <!-- Faixa LED + Nota -->
+    <rect x="28" y="184" width="480" height="6" rx="3" fill="url(#ledBar)"/>
+    <text x="28" y="214" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Hover: sheen sweep 0.55s • elevação -2px • spotlight radial (--mx, --my)</text>
+    <text x="28" y="232" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">Curva padrão: cubic-bezier(0.22, 1, 0.36, 1)  •  prefers-reduced-motion</text>
+
+    <!-- Mini Vitrola Vetorial -->
+    <g transform="translate(556,58)">
+      <rect width="146" height="146" rx="22" fill="#171210" stroke="#E8A849" stroke-width="1.8"/>
+      <circle cx="64" cy="73" r="48" fill="#14161F" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+      <circle cx="64" cy="73" r="38" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <circle cx="64" cy="73" r="28" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+      <circle cx="64" cy="73" r="18" fill="url(#vinylLabel)"/>
+      <circle cx="64" cy="73" r="4" fill="#111"/>
+      <circle cx="122" cy="28" r="9" fill="#E8A849" stroke="#1F1712" stroke-width="2"/>
+      <line x1="122" y1="28" x2="96" y2="88" stroke="#E8ECF5" stroke-width="4" stroke-linecap="round"/>
+      <rect x="89" y="84" width="12" height="12" rx="3" fill="#FF2DA6" transform="rotate(22 95 90)"/>
+    </g>
+    <text x="629" y="226" text-anchor="middle" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5">spin 4.2s linear ∞</text>
+  </g>
+
+  <!-- FAIXA INFERIOR: RAIOS, CAMADAS, BREAKPOINTS & ESPECIFICAÇÃO -->
+  <g transform="translate(56,710)">
+    <rect width="474" height="330" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">04 // RAIOS DE BORDA &amp; FORMA</text>
+    <g transform="translate(28,64)">
+      <rect width="196" height="58" rx="12" fill="rgba(0,229,255,0.1)" stroke="#00E5FF"/>
+      <text x="98" y="34" text-anchor="middle" fill="#F0F5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">12px — Botões</text>
+
+      <rect x="218" width="196" height="58" rx="20" fill="rgba(255,45,166,0.1)" stroke="#FF2DA6"/>
+      <text x="316" y="34" text-anchor="middle" fill="#F0F5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">20px — Cards</text>
+
+      <rect y="78" width="196" height="58" rx="26" fill="rgba(232,168,73,0.12)" stroke="#E8A849"/>
+      <text x="98" y="112" text-anchor="middle" fill="#F6ECDB" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">26px — Modal</text>
+
+      <rect x="218" y="78" width="196" height="58" rx="29" fill="rgba(155,92,255,0.12)" stroke="#9B5CFF"/>
+      <text x="316" y="112" text-anchor="middle" fill="#F0F5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">999px — Pills</text>
+    </g>
+    <text x="28" y="256" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Container &amp; Ritmo</text>
+    <text x="28" y="278" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">max-width: 1180px  •  padding seção: 74px / 52px</text>
+    <text x="28" y="298" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5">grid gaps: 16px–22px  •  4 cenários 16:9 (1344×756)</text>
+  </g>
+
+  <g transform="translate(556,710)">
+    <rect width="474" height="330" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#E8A849" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">05 // PROFUNDIDADE (Z-INDEX DA SALA)</text>
+    <g transform="translate(28,62)">
+      <rect width="418" height="36" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)"/>
+      <text x="14" y="23" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">z:0</text>
+      <text x="58" y="23" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5">#scene-bg (foto base da sala)</text>
+
+      <rect y="44" width="418" height="36" rx="10" fill="rgba(0,229,255,0.09)" stroke="rgba(0,229,255,0.3)"/>
+      <text x="14" y="67" fill="#00E5FF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">z:1</text>
+      <text x="58" y="67" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5">.window-layer (pixel art 256×144 + chuva/neve)</text>
+
+      <rect y="88" width="418" height="36" rx="10" fill="rgba(232,168,73,0.1)" stroke="rgba(232,168,73,0.35)"/>
+      <text x="14" y="111" fill="#E8A849" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">z:2</text>
+      <text x="58" y="111" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5">#scene-fg (máscara WebP com vidros alpha=0)</text>
+
+      <rect y="132" width="418" height="36" rx="10" fill="rgba(255,45,166,0.1)" stroke="rgba(255,45,166,0.35)"/>
+      <text x="14" y="155" fill="#FF2DA6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">z:3+</text>
+      <text x="58" y="155" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5">LEDs, abajur, vinil 3D, letras, relógio, hotspots</text>
+
+      <rect y="176" width="418" height="36" rx="10" fill="rgba(155,92,255,0.12)" stroke="rgba(155,92,255,0.35)"/>
+      <text x="14" y="199" fill="#9B5CFF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">z:30+</text>
+      <text x="58" y="199" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="12.5">Drawers (30) • Toast (50) • Nav (60) • Modal (120)</text>
+    </g>
+  </g>
+
+  <g transform="translate(1056,710)">
+    <rect width="488" height="330" rx="22" fill="rgba(16,22,40,0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="28" y="36" fill="#FF2DA6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600">06 // BREAKPOINTS &amp; ECOSSISTEMA</text>
+    <g transform="translate(28,64)">
+      <text y="16" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Android Horizontal (Landscape)</text>
+      <text y="36" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">max-height: 540px  •  100dvh  •  topbar 1 linha</text>
+      <line y1="52" x2="432" y2="52" stroke="rgba(255,255,255,0.08)"/>
+
+      <text y="78" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Android Vertical (Portrait)</text>
+      <text y="98" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">max-width: 720px  •  safe-area-inset-top  •  scroll</text>
+      <line y1="114" x2="432" y2="114" stroke="rgba(255,255,255,0.08)"/>
+
+      <text y="140" fill="#F0F5FF" font-family="Space Grotesk, system-ui, sans-serif" font-size="13.5" font-weight="700">Tablet / Desktop</text>
+      <text y="160" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">≤940px: 2 colunas  •  &gt;1060px: 3 colunas completas</text>
+      <line y1="176" x2="432" y2="176" stroke="rgba(255,255,255,0.08)"/>
+
+      <text y="206" fill="#E8A849" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11.5" font-weight="600">4 cenários • 17 rádios MP3 24/7 • 8 discos offline</text>
+      <text y="226" fill="#9AA8C7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="11">MediaSession nativa • Segundo plano • Zero anúncios</text>
+    </g>
+  </g>
+
+  <!-- Rodapé -->
+  <text x="56" y="1084" fill="#7D8AA8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">Nocturne Vinyl  •  Design System Oficial  •  Idealizado e desenvolvido por Jefferson Magno</text>
+  <text x="1544" y="1084" text-anchor="end" fill="#7D8AA8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12">SVG Vetorial + PNG Alta Resolução (1600×1120)</text>
+</svg>
